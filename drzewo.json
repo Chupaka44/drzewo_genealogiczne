@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-18T22:06:44.272Z",
+ "exported": "2026-12-18T22:24:30.675Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -2293,7 +2293,7 @@
    "birthDate": "09 03 1886",
    "birthPlace": "Chorkówka",
    "deceased": true,
-   "sources": "Akt ślubu poz. 5:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=044.jpg&x=155&y=1925&zoom=2",
+   "sources": "Akt ślubu poz. 5:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=044.jpg&x=155&y=1925&zoom=2\n\nzapowiedzi poz 1 prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=6500&kt=1&plik=141.jpg&x=2320&y=411&zoom=2.25",
    "events": [
     {
      "date": "17 05 1903",
