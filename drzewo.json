@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-18T21:45:26.890Z",
+ "exported": "2026-12-18T22:06:44.272Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9746,6 +9746,19 @@
    "events": [],
    "motherId": "pmvy2w8j4rzt9yu",
    "fatherId": "pmvy2tc8vyn73nb"
+  },
+  {
+   "id": "pmxtjeqi5mp3df1",
+   "firstName": "Adam",
+   "lastName": "Mazur",
+   "gender": "M",
+   "birthDate": "04 05 1905",
+   "birthPlace": "Borysław",
+   "deceased": true,
+   "sources": "akt urodzenia (poz. 3 lewa strona):\nhttps://archium.tsdial.archives.gov.ua/static/files/608/608857.jpg",
+   "events": [],
+   "motherId": "pmvy5xx8jap348f",
+   "fatherId": "pmvy5xtm74v969c"
   }
  ],
  "unions": [
