@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-18T22:24:30.675Z",
+ "exported": "2026-12-18T22:28:44.631Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -1527,10 +1527,11 @@
    "maidenName": "Mazur",
    "gender": "K",
    "birthDate": "8 5 1907",
+   "birthPlace": "Drohobycz",
    "deceased": true,
    "deathDate": "31 08 2001",
    "burialPlace": "Libusza",
-   "sources": "akt małżeństwa poz. 11 prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=089.jpg&x=1053&y=0&zoom=2.41",
+   "sources": "akt urodzenia:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=7005&kt=1&plik=045.jpg&x=0&y=310&zoom=3.7800000000000002\n\nakt małżeństwa poz. 11 prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=089.jpg&x=1053&y=0&zoom=2.41",
    "events": [
     {
      "date": "28 09 1924",
