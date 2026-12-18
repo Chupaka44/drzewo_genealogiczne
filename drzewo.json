@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-18T22:29:26.011Z",
+ "exported": "2026-12-18T22:30:13.471Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -1509,7 +1509,7 @@
    "birthPlace": "Dominikowice",
    "deceased": true,
    "deathDate": "1984",
-   "sources": "Akt urodzenia poz. 41:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5689&se=&sy=3525&kt=1&plik=089.jpg&x=0&y=661&zoom=1.9100000000000001\n\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=7005&kt=1&plik=095.jpg\n\nakt małżeństwa poz. 11 prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=089.jpg&x=1053&y=0&zoom=2.41",
+   "sources": "Akt urodzenia poz. 41:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5689&se=&sy=3525&kt=1&plik=089.jpg&x=0&y=661&zoom=1.9100000000000001\n\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=7005&kt=1&plik=095.jpg\n\nakt małżeństwa poz. 11 prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=4515&kt=1&plik=089.jpg&x=1053&y=0&zoom=2.41\n\nZapowiedzi:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=7015&kt=1&plik=355.jpg",
    "events": [
     {
      "date": "28 09 1924",
