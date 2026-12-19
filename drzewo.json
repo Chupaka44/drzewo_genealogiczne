@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:48:50.671Z",
+ "exported": "2026-12-19T21:49:37.699Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9841,7 +9841,7 @@
    "id": "pmxuxzmifnlaozp",
    "firstName": "Marianna",
    "lastName": "Kosiba",
-   "maidenName": "Jasica?",
+   "maidenName": "Jaszowicz?",
    "gender": "K",
    "deceased": true,
    "events": []
