@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:46:42.343Z",
+ "exported": "2026-12-19T21:47:22.423Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9805,7 +9805,8 @@
      "title": "ślub",
      "place": "Libusza"
     }
-   ]
+   ],
+   "fatherId": "pmxuy6kn8o56v6k"
   },
   {
    "id": "pmxuwnej917fuqm",
@@ -9839,6 +9840,14 @@
    "lastName": "Kosiba",
    "maidenName": "Jasica?",
    "gender": "K",
+   "deceased": true,
+   "events": []
+  },
+  {
+   "id": "pmxuy6kn8o56v6k",
+   "firstName": "Antoni",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
    "deceased": true,
    "events": []
   }
