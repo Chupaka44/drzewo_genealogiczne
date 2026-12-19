@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:48:30.419Z",
+ "exported": "2026-12-19T21:48:50.671Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9816,6 +9816,7 @@
    "lastName": "Przybyłowicz",
    "maidenName": "Kosiba",
    "gender": "K",
+   "birthDate": "1823",
    "deceased": true,
    "sources": "źródło z aktu urodzenia Weroniki i Teresy\n\nakt małżestwa poz. 20:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&se=&sy=1841&kt=2&plik=003.jpg&x=0&y=1282&zoom=2.96",
    "events": [
