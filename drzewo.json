@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T11:52:52.233Z",
+ "exported": "2026-12-19T11:53:02.759Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9711,11 +9711,11 @@
   {
    "id": "pmxtktumg3uds5y",
    "firstName": "Adam",
-   "lastName": "Mazurek",
+   "lastName": "Mazur",
    "gender": "M",
    "birthDate": "1905-05-04",
    "birthPlace": "Borysław",
-   "deceased": false,
+   "deceased": true,
    "notes": "Źródła: Adam Mazurek, Borysław, ur. 04.05.1905, chrzest 07.05.1905. CDIAL 618/2/2304, akt 119.\nhttps://archium.tsdial.archives.gov.ua/static/files/608/608857.jpg\n\nZapowiedzi ślubne, Libusza 1903, poz. 10, prawa strona. Maciej Mazur, kowal, dom 110. Pryscylia Liwosz, córka Antoniny, dom 82.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=6500&kt=1&plik=141.jpg",
    "events": [],
    "fatherId": "pmxtktum1v0jijc",
