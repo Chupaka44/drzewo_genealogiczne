@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:47:22.423Z",
+ "exported": "2026-12-19T21:48:02.082Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9806,7 +9806,8 @@
      "place": "Libusza"
     }
    ],
-   "fatherId": "pmxuy6kn8o56v6k"
+   "fatherId": "pmxuy6kn8o56v6k",
+   "motherId": "pmxuy79ykaa523z"
   },
   {
    "id": "pmxuwnej917fuqm",
@@ -9848,6 +9849,15 @@
    "firstName": "Antoni",
    "lastName": "Przybyłowicz",
    "gender": "M",
+   "deceased": true,
+   "events": []
+  },
+  {
+   "id": "pmxuy79ykaa523z",
+   "firstName": "Małgorzata",
+   "lastName": "Przybyłowicz",
+   "maidenName": "Czapka",
+   "gender": "K",
    "deceased": true,
    "events": []
   }
@@ -11652,6 +11662,12 @@
    "id": "umxuy0jtq2rq5bb",
    "a": "pmxuxzdp975f4w4",
    "b": "pmxuxzmifnlaozp",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "umxuy7pw6xgw4fs",
+   "a": "pmxuy6kn8o56v6k",
+   "b": "pmxuy79ykaa523z",
    "status": "malzenstwo"
   }
  ]
