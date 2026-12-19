@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T11:54:48.334Z",
+ "exported": "2026-12-19T11:55:01.618Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9743,6 +9743,14 @@
    "deceased": false,
    "notes": "Do sprawdzenia, czy to również ojciec Michała Liwosza z Chorkówki. Matka Antoniny pozostaje nieustalona.\n\nŹródła: Eugeniusz Mosur, Tustanowice, ur. 11.05.1909, chrzest 30.05.1909. CDIAL 618/2/2737, akt 262. W rubryce matki wymieniono Antoninę Liwosz, córkę Andrzeja.\nhttps://archium.tsdial.archives.gov.ua/static/files/772/772832.jpg\n\nPorównawczo, akt zgonu Michała Liwosza, Libusza 1928, poz. 39.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=5510&kt=1&plik=029.jpg",
    "events": []
+  },
+  {
+   "id": "pmxud0z68g3vk6s",
+   "firstName": "Stefania",
+   "lastName": "Mazur",
+   "gender": "K",
+   "deceased": true,
+   "events": []
   }
  ],
  "unions": [
@@ -11521,6 +11529,12 @@
    "id": "umxtktumilzgs2m",
    "a": "pmxtktumgf42lmk",
    "b": "pmxtktumgob1mq8",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "umxud13tnnroaps",
+   "a": "pmxtktumg3uds5y",
+   "b": "pmxud0z68g3vk6s",
    "status": "malzenstwo"
   }
  ]
