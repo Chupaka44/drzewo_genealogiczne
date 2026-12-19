@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T11:55:01.618Z",
+ "exported": "2026-12-19T21:00:46.368Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9751,6 +9751,19 @@
    "gender": "K",
    "deceased": true,
    "events": []
+  },
+  {
+   "id": "pmxuwglofo3f9c6",
+   "firstName": "Teresa",
+   "maidenName": "Haluch",
+   "gender": "K",
+   "birthDate": "14 02 1889",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "akt urodzenia poz 11:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&se=&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83",
+   "events": [],
+   "motherId": "pmxtktum78elfn7",
+   "fatherId": "pmxtktum78h38uo"
   }
  ],
  "unions": [
