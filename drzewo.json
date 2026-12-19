@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:01:02.516Z",
+ "exported": "2026-12-19T21:01:14.512Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -4773,7 +4773,8 @@
    "lastName": "Haluch",
    "gender": "M",
    "deceased": true,
-   "events": []
+   "events": [],
+   "fatherId": "pmxuwjc70ll8joa"
   },
   {
    "id": "pmxtktum78elfn7",
@@ -9764,6 +9765,14 @@
    "events": [],
    "motherId": "pmxtktum78elfn7",
    "fatherId": "pmxtktum78h38uo"
+  },
+  {
+   "id": "pmxuwjc70ll8joa",
+   "firstName": "Józef",
+   "lastName": "Haluch",
+   "gender": "M",
+   "deceased": true,
+   "events": []
   }
  ],
  "unions": [
