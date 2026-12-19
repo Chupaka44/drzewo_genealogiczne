@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:41:39.572Z",
+ "exported": "2026-12-19T21:42:27.623Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9807,13 +9807,23 @@
    "deceased": true,
    "sources": "źródło z aktu urodzenia Weroniki i Teresy",
    "events": [],
-   "fatherId": "pmxuxzdp975f4w4"
+   "fatherId": "pmxuxzdp975f4w4",
+   "motherId": "pmxuxzmifnlaozp"
   },
   {
    "id": "pmxuxzdp975f4w4",
    "firstName": "Andrzej",
    "lastName": "Kosiba",
    "gender": "M",
+   "deceased": true,
+   "events": []
+  },
+  {
+   "id": "pmxuxzmifnlaozp",
+   "firstName": "Marianna",
+   "lastName": "Kosiba",
+   "maidenName": "Jasica?",
+   "gender": "K",
    "deceased": true,
    "events": []
   }
@@ -11612,6 +11622,12 @@
    "id": "umxuwnz5yfuiwo2",
    "a": "pmxuwn7msq89xuk",
    "b": "pmxuwnej917fuqm",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "umxuy0jtq2rq5bb",
+   "a": "pmxuxzdp975f4w4",
+   "b": "pmxuxzmifnlaozp",
    "status": "malzenstwo"
   }
  ]
