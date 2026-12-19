@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T21:48:02.082Z",
+ "exported": "2026-12-19T21:48:09.470Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9858,6 +9858,15 @@
    "lastName": "Przybyłowicz",
    "maidenName": "Czapka",
    "gender": "K",
+   "deceased": true,
+   "events": [],
+   "fatherId": "pmxuy7s18xtui0e"
+  },
+  {
+   "id": "pmxuy7s18xtui0e",
+   "firstName": "Jan",
+   "lastName": "Czapka",
+   "gender": "M",
    "deceased": true,
    "events": []
   }
