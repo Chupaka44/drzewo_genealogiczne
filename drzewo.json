@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-19T22:26:37.283Z",
+ "exported": "2026-12-20T08:42:15.706Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -3643,7 +3643,7 @@
    "birthPlace": "Dzielec",
    "deceased": true,
    "notes": "Chrzest: Dzielec nr 21 (dom dziadka Kazimierza Rydarowicza), 2.11.1845. Chrzestna m.in. Katarzyna, żona Pawła Setlaka.\n\nChrzestny w Dzielcu: 1878 (Wiktoria Putlak, dom 13), 1.03.1882 (Grzegorz, syn Jana Setlaka i Zofii Pyznar), 12.02.1888 (Maciej, syn brata Jana). Żona Marianna chrzestną w 1878 (Zofia, dom 24) – zapis „Marianna Setlak – Martini”.\n\nZMARŁ PRAWDOPODOBNIE MIĘDZY STYCZNIEM 1901 A STYCZNIEM 1902: w zapowiedziach córki Maryi (I 1901) zapisany bez „śp.”, w zapowiedziach syna Józefa (I 1902) jako „śp. Marcin”. Wdowa Marya (Marianna) Knapik żyła w I 1902.",
-   "sources": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&se=&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.2800000000000002\n\nakt urodzenia poz. środek strona prawa:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&se=&sy=3565&kt=1&plik=044.jpg&x=1780&y=1036&zoom=0.7799999999999998",
+   "sources": "Cieklin, księga zapowiedzi, 1873, poz. 42, ostatni wpis na lewej stronie:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.28\n\nakt urodzenia poz. środek strona prawa:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&se=&sy=3565&kt=1&plik=044.jpg&x=1780&y=1036&zoom=0.7799999999999998",
    "events": [],
    "fatherId": "pcs",
    "motherId": "pct"
@@ -3655,9 +3655,10 @@
    "maidenName": "Knapik",
    "gender": "K",
    "birthDate": "1855",
+   "birthPlace": "Pagorzyna (prawdopodobnie)",
    "deceased": true,
-   "notes": "Teoria że wdowa po zmarłym Pawle Ryznarze/Pyznarze (patrz rybryka zapowiedzi marcin i marianna)",
-   "sources": "Akt zapowiedzi poz. ostatnia lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&se=&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.2800000000000002",
+   "notes": "Urodzona około 1855 r. według wieku 18 lat w zapowiedziach z 1873 r. W rubryce miejsca urodzenia odczytano prawdopodobnie Pagorzynę, w rubryce zamieszkania Pagórek. Dom nr 11. Dokładna data urodzenia nieustalona.\n\nCórka Magdaleny Knapikówny, co potwierdza także akt urodzenia syna Józefa z 1877 r. Ojciec Marianny pozostaje nieustalony.\n\nPrzed ślubem z Marcinem Setlakiem była wdową po Pawle. Nazwisko pierwszego męża odczytano wstępnie jako Pyznar lub Ryznar. W lokalnych źródłach Pyznar występuje również jako Pyzner. Akt pierwszego ślubu nieodnaleziony.\n\nWykluczono Marię Knapik z Jareniówki z 1854 r., córkę Wawrzyńca i Anny, oraz Mariannę Knapik z Opacia, córkę Antoniego i Magdaleny z domu Syzdek, zmarłą 15.05.1860 r.",
+   "sources": "Cieklin, księga zapowiedzi, 1873, poz. 42, ostatni wpis na lewej stronie:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.28\n\nPagórek, akt urodzenia Józefa Setlaka z 10.02.1877, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg&x=0&y=303&zoom=3.03\n\nKwerenda porównawcza, wykluczona osoba. Jareniówka, chrzest Marii Knapik, 1854, skan 044, prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5885&sy=3550&kt=1&plik=044.jpg\n\nKwerenda porównawcza, wykluczona osoba. Opacie, urodzenie Marianny Knapik 27.03.1854, poz. 1, oraz zgon 15.05.1860, poz. 4, dom nr 20:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5690&sy=3565&kt=1&plik=019.jpg\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5690&sy=5500&kt=1&plik=024.jpg",
    "events": [],
    "motherId": "p9g"
   },
@@ -3666,7 +3667,9 @@
    "firstName": "Magdalena",
    "lastName": "Knapik",
    "gender": "K",
-   "deceased": false,
+   "deceased": true,
+   "notes": "Matka Marianny Knapik, późniejszej żony Marcina Setlaka. W zapowiedziach z 1873 r. zapisana jako Magdalena Knapikówna. Daty życia i rodzice nieustalone.",
+   "sources": "Cieklin, księga zapowiedzi, 1873, poz. 42, ostatni wpis na lewej stronie:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.28\n\nPagórek, akt urodzenia Józefa Setlaka z 10.02.1877, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg&x=0&y=303&zoom=3.03",
    "events": []
   },
   {
@@ -4785,12 +4788,17 @@
    "birthDate": "1851-01-30",
    "birthPlace": "Libusza",
    "deceased": true,
-   "notes": "W metryce bliźniąt z 1889 r. matka Ignacego figuruje jako Marianna z Pietruszów. W jego metryce z 1851 r. zapisano Annę Pietruszę.",
-   "sources": "Akt urodzenia i chrztu Ignacego Halucha, Libusza 1851, poz. 4, dom nr 25:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1851&kt=1&plik=004.jpg&x=0&y=901&zoom=4.69\n\nAkt urodzenia i chrztu bliźniąt, Libusza 1889, poz. 10–11, dom nr 228:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83",
+   "notes": "W metryce bliźniąt z 1889 r. matka Ignacego figuruje jako Marianna z Pietruszów. W jego metryce z 1851 r. zapisano Annę Pietruszę.\n\nAkt ślubu z 1873 r. oraz akt urodzenia z 1851 r. zgodnie wymieniają Annę Pietruszę jako matkę Ignacego. Forma Marianna w metryce bliźniąt z 1889 r. jest prawdopodobnie pomyłką w zapisie.",
+   "sources": "Akt urodzenia i chrztu Ignacego Halucha, Libusza 1851, poz. 4, dom nr 25:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1851&kt=1&plik=004.jpg&x=0&y=901&zoom=4.69\n\nAkt urodzenia i chrztu bliźniąt, Libusza 1889, poz. 10–11, dom nr 228:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83\n\nAkt ślubu Ignacego Halucha i Marianny Przybyłowicz, Libusza, listopad 1873, poz. 8, prawa strona. Wstępny odczyt dnia: 18. Ignacy z domu nr 25, Marianna z domu nr 173.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=078.jpg&x=459&y=235&zoom=3.64",
    "events": [
     {
      "date": "1851-01-30",
      "title": "chrzest",
+     "place": "Libusza"
+    },
+    {
+     "date": "1873-11",
+     "title": "ślub",
      "place": "Libusza"
     }
    ],
@@ -4803,10 +4811,20 @@
    "lastName": "Haluch",
    "maidenName": "Przybyłowicz",
    "gender": "K",
+   "birthDate": "1853-01-03",
+   "birthPlace": "Libusza",
    "deceased": true,
    "notes": "W metryce bliźniąt podana jako córka Mikołaja Przybyłowicza i Anny z Kosibów.",
-   "sources": "Akt urodzenia i chrztu bliźniąt, Libusza 1889, poz. 10–11, dom nr 228:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83",
-   "events": []
+   "sources": "Akt urodzenia i chrztu bliźniąt, Libusza 1889, poz. 10–11, dom nr 228:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83\n\nAkt urodzenia Marianny Przybyłowicz, Libusza 1853, poz. 1. Urodzona 03.01.1853, dom nr 75. Rodzice: Mikołaj Przybyłowicz i Anna Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1853&kt=1&plik=003.jpg\n\nAkt ślubu Ignacego Halucha i Marianny Przybyłowicz, Libusza, listopad 1873, poz. 8, prawa strona. Wstępny odczyt dnia: 18. Ignacy z domu nr 25, Marianna z domu nr 173.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=078.jpg&x=459&y=235&zoom=3.64",
+   "events": [
+    {
+     "date": "1873-11",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "phal001",
+   "motherId": "phal002"
   },
   {
    "id": "pcc",
@@ -6719,6 +6737,8 @@
    "lastName": "Pyznar?",
    "gender": "M",
    "deceased": true,
+   "notes": "Pierwszy mąż Marianny Knapik. Marianna była po nim wdową już jesienią 1873 r. Odczyt nazwiska niepewny: Pyznar lub Ryznar. Paweł Pyzner z domu nr 213 w Osobnicy i Paweł Pyznar, ojciec Wawrzyńca z Katarzyną w 1872 r., pozostają niezweryfikowanymi tropami.",
+   "sources": "Cieklin, księga zapowiedzi, 1873, poz. 42, ostatni wpis na lewej stronie:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.28\n\nTrop bez potwierdzenia tożsamości. Spis właścicieli domów w Osobnicy, poz. 388, dom nr 213, Paweł Pyzner:\nhttps://www.orbikfamily.com/ulaszek/1874-Osobnica-List.htm\n\nTrop bez potwierdzenia tożsamości. Osobnica, metryka Wawrzyńca, ur. 20.07.1872, poz. 69, rodzice Paweł Pyznar i Katarzyna:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5699&sy=3500&kt=1&plik=034.jpg",
    "events": []
   },
   {
@@ -8478,8 +8498,14 @@
    "deathPlace": "Libusza dom nr 102",
    "burialPlace": "Libusza",
    "notes": "Zm. 17.01.1889 (pogrzeb 19.01), dom 102, nr 3: „Theophila Haluch, vidua post p.d. Ludovicum Haluch, filia Stanislai Mazur et Annae Lignar”, lat 63 (ur. ok. 1826). Przyczyna: cancer. Siostra Władysława.",
-   "sources": "akt zgonu poz. 3 (prawa strona): https://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=5505&kt=1&plik=047.jpg",
-   "events": [],
+   "sources": "akt zgonu poz. 3 (prawa strona): https://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&se=&sy=5505&kt=1&plik=047.jpg\n\nAkt ślubu Ludwika Halucha i Teofili Mazurek, Libusza, 02.10.1843, poz. 9, dom nr 102. Rodzice Ludwika: Bartłomiej Haluch i Jadwiga Świerz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1843&kt=2&plik=002.jpg&x=0&y=199&zoom=4.68",
+   "events": [
+    {
+     "date": "1843-10-02",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
    "fatherId": "pkx",
    "motherId": "pl0"
   },
@@ -10016,7 +10042,9 @@
    "lastName": "Haluch",
    "gender": "M",
    "deceased": true,
-   "sources": "Akt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Józefa Halucha i Anny Sroki, wdowy po Janie, Libusza 1848, poz. 5, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=024.jpg&x=0&y=900&zoom=3.64",
+   "deathDate": "1831-12-31",
+   "deathPlace": "Libusza",
+   "sources": "Akt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Józefa Halucha i Anny Sroki, wdowy po Janie, Libusza 1848, poz. 5, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=024.jpg&x=0&y=900&zoom=3.64\n\nAkt zgonu Bartłomieja Halucha (Chaluch), Libusza, 31.12.1831. Lat 38, mąż Jadwigi Świerz. W skanie dom nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=5500&kt=1&plik=050.jpg&x=0&y=900&zoom=3.64",
    "events": [
     {
      "date": "1815-11-12",
@@ -10032,7 +10060,10 @@
    "maidenName": "Świerz",
    "gender": "K",
    "deceased": true,
-   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39\n\nAkt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Józefa Halucha i Anny Sroki, wdowy po Janie, Libusza 1848, poz. 5, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=024.jpg&x=0&y=900&zoom=3.64",
+   "deathDate": "1859-04-14",
+   "deathPlace": "Libusza",
+   "notes": "W akcie ślubu z 1832 r. podano 31 lat, natomiast wiek 64 lat w akcie zgonu jest zgodny z metryką chrztu z 8.10.1794. Zapis matki w metryce z 1794 r. wymaga ponownego odczytu.",
+   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39\n\nAkt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Józefa Halucha i Anny Sroki, wdowy po Janie, Libusza 1848, poz. 5, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=024.jpg&x=0&y=900&zoom=3.64\n\nAkt zgonu Bartłomieja Halucha (Chaluch), Libusza, 31.12.1831. Lat 38, mąż Jadwigi Świerz. W skanie dom nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=5500&kt=1&plik=050.jpg&x=0&y=900&zoom=3.64\n\nAkt zgonu Anny Haluch (Chaluch), Libusza, 19.08.1832, dom nr 102. Lat 3, córka Bartłomieja i Jadwigi Świerz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=3&plik=002.jpg&x=0&y=898&zoom=4.71\n\nAkt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6\n\nAkt zgonu Jadwigi Opiekun, Libusza, 14.04.1859, poz. 10, dom nr 102. Lat 64, wdowa po Kazimierzu.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1859&kt=3&plik=003.jpg&x=0&y=300&zoom=3.31\n\nAkt zgonu Kazimierza Opiekuna, Libusza, 01.04.1854, poz. 26, dom nr 102. Lat 48, mąż Jadwigi, córki Tomasza Świerza.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1854&kt=3&plik=004.jpg&x=0&y=900&zoom=3.31",
    "events": [
     {
      "date": "1815-11-12",
@@ -10042,6 +10073,11 @@
     {
      "date": "1794-10-08",
      "title": "chrzest",
+     "place": "Libusza"
+    },
+    {
+     "date": "1832-10-10",
+     "title": "ślub",
      "place": "Libusza"
     }
    ],
@@ -10054,16 +10090,19 @@
    "lastName": "Świerz",
    "gender": "M",
    "deceased": true,
-   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39\n\nAkt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64",
+   "notes": "Możliwy zgon 23.01.1828 w domu nr 89. Wiek 80 lat różni się o około 12 lat od oszacowania na podstawie prawdopodobnego ślubu z 1786 r. Tożsamość w akcie zgonu do potwierdzenia.",
+   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39\n\nAkt ślubu Bartłomieja Halucha i Jadwigi Świerz, Libusza, 12.11.1815, prawa strona. Oboje zapisani w wieku 20 lat, dom pana młodego nr 102.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=017.jpg&x=459&y=620&zoom=3.64\n\nMetryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6\n\nMetryka chrztu Apolonii Świerz, Libusza, 09.01.1800, dół lewej strony. Rodzice: Tomasz Świerz i Marianna, nazwisko odczytane jako Zawadczonka.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=033.jpg&x=0&y=900&zoom=3.64\n\nPrawdopodobny ślub Tomasza Świerza i Marianny, Libusza, 16.10.1786. Nazwisko panny młodej odczytane wstępnie jako Zawadczonka.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=005.jpg\n\nMożliwy akt zgonu Tomasza Świerza, Libusza, 23.01.1828, dom nr 89. Wdowiec po Mariannie, wpisano 80 lat.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1828&kt=3&plik=001.jpg&x=0&y=704&zoom=4.59",
    "events": []
   },
   {
    "id": "pom",
    "firstName": "Marianna",
+   "lastName": "Świerz",
+   "maidenName": "Zawadowicz",
    "gender": "K",
    "deceased": true,
-   "notes": "Nazwisko panieńskie w metryce Jadwigi odczytane wstępnie jako Srocowna (Sroka). Do potwierdzenia.",
-   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39",
+   "notes": "Akt drugiego ślubu Jadwigi podaje Mariannę Zawadowicz. W chrzcie Apolonii odczytano formę Zawadczonka. Wcześniejszy roboczy odczyt Srocowna z metryki Jadwigi wymaga ponownej weryfikacji.",
+   "sources": "Metryka chrztu Jadwigi Świerz, Libusza, 08.10.1794, skan 020, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=020.jpg&x=0&y=288&zoom=3.39\n\nAkt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6\n\nMetryka chrztu Apolonii Świerz, Libusza, 09.01.1800, dół lewej strony. Rodzice: Tomasz Świerz i Marianna, nazwisko odczytane jako Zawadczonka.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=033.jpg&x=0&y=900&zoom=3.64\n\nPrawdopodobny ślub Tomasza Świerza i Marianny, Libusza, 16.10.1786. Nazwisko panny młodej odczytane wstępnie jako Zawadczonka.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4505&kt=1&plik=005.jpg",
    "events": []
   },
   {
@@ -10071,12 +10110,20 @@
    "firstName": "Paweł",
    "lastName": "Haluch",
    "gender": "M",
-   "deceased": false,
-   "sources": "Metryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64",
+   "deceased": true,
+   "deathDate": "1839-06-12",
+   "deathPlace": "Libusza",
+   "notes": "Wiek 27 lat w akcie zgonu nie zgadza się z datą chrztu w 1817 r. Akt ponownego ślubu Marianny wprost identyfikuje ją jako wdowę po Pawle Haluchu.",
+   "sources": "Metryka chrztu Pawła Halucha, Libusza, 06.01.1817, dom nr 102, skan 055:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=055.jpg&x=0&y=887&zoom=3.64\n\nAkt ślubu Pawła Halucha i Marianny Przybyłowicz, Libusza, 21.11.1837, prawa strona, wpis nr 2. Rodzice Marianny: Józef Przybyłowicz i Anna, której nazwisko odczytano wstępnie jako Kosińska.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=002.jpg&x=459&y=652&zoom=3.64\n\nAkt zgonu Pawła Halucha, Libusza, 12.06.1839, po lewej pod nagłówkiem Junius. Ogrodnik, zapisany wiek 27 lat.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1839&kt=3&plik=002.jpg&x=0&y=900&zoom=4.73\n\nAkt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
    "events": [
     {
      "date": "1817-01-06",
      "title": "chrzest",
+     "place": "Libusza"
+    },
+    {
+     "date": "1837-11-21",
+     "title": "ślub",
      "place": "Libusza"
     }
    ],
@@ -10090,8 +10137,10 @@
    "gender": "K",
    "birthDate": "1829-06-14",
    "birthPlace": "Libusza",
-   "deceased": false,
-   "sources": "Indeks urodzenia Anny Chaluch, Libusza, dom nr 102. Rodzice Bartłomiej i Jadwiga.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=B&search_lastname=Chaluch&search_name=Anna&search_lastname2=&from_date=1829&to_date=1829",
+   "deceased": true,
+   "deathDate": "1832-08-19",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia Anny Chaluch, Libusza, dom nr 102. Rodzice Bartłomiej i Jadwiga.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=B&search_lastname=Chaluch&search_name=Anna&search_lastname2=&from_date=1829&to_date=1829\n\nAkt zgonu Anny Haluch (Chaluch), Libusza, 19.08.1832, dom nr 102. Lat 3, córka Bartłomieja i Jadwigi Świerz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=3&plik=002.jpg&x=0&y=898&zoom=4.71",
    "events": [],
    "fatherId": "poj",
    "motherId": "pok"
@@ -10201,6 +10250,530 @@
    "events": [],
    "fatherId": "poa",
    "motherId": "po9"
+  },
+  {
+   "id": "phal001",
+   "firstName": "Mikołaj",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "deceased": true,
+   "notes": "Ojciec Marianny, żony Ignacego Halucha. W drzewie występuje też Mikołaj Przybyłowicz związany z Zofią Baran. Zbieżność imienia i nazwiska wymaga porównania aktów.",
+   "sources": "Akt urodzenia Marianny Przybyłowicz, Libusza 1853, poz. 1. Urodzona 03.01.1853, dom nr 75. Rodzice: Mikołaj Przybyłowicz i Anna Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1853&kt=1&plik=003.jpg\n\nAkt ślubu Ignacego Halucha i Marianny Przybyłowicz, Libusza, listopad 1873, poz. 8, prawa strona. Wstępny odczyt dnia: 18. Ignacy z domu nr 25, Marianna z domu nr 173.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=078.jpg&x=459&y=235&zoom=3.64\n\nIndeksy urodzeń dzieci Mikołaja Przybyłowicza i Anny Kosiby, domy nr 75 i 173.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": []
+  },
+  {
+   "id": "phal002",
+   "firstName": "Anna",
+   "lastName": "Przybyłowicz",
+   "maidenName": "Kosiba",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Akt urodzenia Marianny Przybyłowicz, Libusza 1853, poz. 1. Urodzona 03.01.1853, dom nr 75. Rodzice: Mikołaj Przybyłowicz i Anna Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1853&kt=1&plik=003.jpg\n\nAkt ślubu Ignacego Halucha i Marianny Przybyłowicz, Libusza, listopad 1873, poz. 8, prawa strona. Wstępny odczyt dnia: 18. Ignacy z domu nr 25, Marianna z domu nr 173.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=078.jpg&x=459&y=235&zoom=3.64\n\nIndeksy urodzeń dzieci Mikołaja Przybyłowicza i Anny Kosiby, domy nr 75 i 173.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": []
+  },
+  {
+   "id": "phal003",
+   "firstName": "Jan",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "birthDate": "1843-10-23",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1843-10-23, poz. 65, dom nr 75.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal004",
+   "firstName": "Antoni",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "birthDate": "1848-04-23",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1848-04-23, poz. 5, dom nr 75. Bliźniak Wojciecha.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal005",
+   "firstName": "Wojciech",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "birthDate": "1848-04-23",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1848-04-23, poz. 5, dom nr 75. Bliźniak Antoniego.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal006",
+   "firstName": "Andrzej",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "birthDate": "1851-11-26",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1851-11-26, poz. 39, dom nr 75.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal007",
+   "firstName": "Jan",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "birthDate": "1855-06-07",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1855-06-07, poz. 15, dom nr 75. Osobny wpis względem Jana urodzonego w 1843 r.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal008",
+   "firstName": "Ludwika",
+   "lastName": "Przybyłowicz",
+   "gender": "K",
+   "birthDate": "1857-12-25",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1857-12-25, poz. 44, dom nr 173.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal009",
+   "firstName": "Zofia",
+   "lastName": "Przybyłowicz",
+   "gender": "K",
+   "birthDate": "1860-04-12",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1860-04-12, poz. 13, dom nr 173.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Przyby%C5%82owicz&search_name=Miko%C5%82aj&search_lastname2=&from_date=1843&to_date=1860",
+   "events": [],
+   "fatherId": "phal001",
+   "motherId": "phal002"
+  },
+  {
+   "id": "phal010",
+   "firstName": "Kazimierz",
+   "lastName": "Opiekun",
+   "gender": "M",
+   "deceased": true,
+   "deathDate": "1854-04-01",
+   "deathPlace": "Libusza",
+   "notes": "W akcie ślubu podano pochodzenie z Wójtowej.",
+   "sources": "Akt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6\n\nAkt zgonu Kazimierza Opiekuna, Libusza, 01.04.1854, poz. 26, dom nr 102. Lat 48, mąż Jadwigi, córki Tomasza Świerza.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1854&kt=3&plik=004.jpg&x=0&y=900&zoom=3.31",
+   "events": [
+    {
+     "date": "1832-10-10",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "phal011",
+   "motherId": "phal012"
+  },
+  {
+   "id": "phal011",
+   "firstName": "Wawrzyniec",
+   "lastName": "Opiekun",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6",
+   "events": []
+  },
+  {
+   "id": "phal012",
+   "firstName": "Zofia",
+   "lastName": "Opiekun",
+   "maidenName": "Dybaś",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Akt ślubu Kazimierza Opiekuna i Jadwigi, wdowy po Bartłomieju Haluchu, Libusza, 10.10.1832, prawa strona. Rodzice Jadwigi: Tomasz Świerz i Marianna Zawadowicz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1832&kt=2&plik=002.jpg&x=0&y=723&zoom=4.6",
+   "events": []
+  },
+  {
+   "id": "phal014",
+   "firstName": "Franciszka",
+   "lastName": "Opiekun",
+   "gender": "K",
+   "birthDate": "1833-02-22",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "deathDate": "1834-08-22",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia Franciszki Opiekun, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Opiekun&search_name=&search_lastname2=&from_date=1832&to_date=1854\n\nIndeks zgonu Franciszki Opiekun, Libusza, 22.08.1834, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=06mp&rid=D&search_lastname=Opiekun&search_name=Kazimierz&search_lastname2=&from_date=1832&to_date=1859",
+   "events": [],
+   "fatherId": "phal010",
+   "motherId": "pok"
+  },
+  {
+   "id": "phal015",
+   "firstName": "Wojciech",
+   "lastName": "Opiekun",
+   "gender": "M",
+   "deceased": true,
+   "deathDate": "1834-03-20",
+   "deathPlace": "Libusza",
+   "notes": "Wspólny dom i ojciec wskazują na rodzinę Kazimierza i Jadwigi. Imię matki czeka na potwierdzenie w metryce urodzenia. Wpis urodzenia Wojciecha z domu nr 25 dotyczy innego dziecka.",
+   "sources": "Akt zgonu Wojciecha Opiekuna, Libusza, 20.03.1834, dom nr 102. Syn Kazimierza, wiek zapisany jako miesiąc.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1834&kt=3&plik=002.jpg&x=0&y=897&zoom=4.65",
+   "events": [],
+   "fatherId": "phal010"
+  },
+  {
+   "id": "phal016",
+   "firstName": "Michał",
+   "lastName": "Opiekun",
+   "gender": "M",
+   "birthDate": "1835-08-26",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia Michała Opiekuna, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Opiekun&search_name=&search_lastname2=&from_date=1832&to_date=1854",
+   "events": [],
+   "fatherId": "phal010",
+   "motherId": "pok"
+  },
+  {
+   "id": "phal017",
+   "firstName": "Wojciech",
+   "lastName": "Opiekun",
+   "gender": "M",
+   "birthDate": "1837-03-26",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia Wojciecha Opiekuna, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Opiekun&search_name=&search_lastname2=&from_date=1832&to_date=1854",
+   "events": [],
+   "fatherId": "phal010",
+   "motherId": "pok"
+  },
+  {
+   "id": "phal018",
+   "firstName": "Apolonia",
+   "lastName": "Świerz",
+   "gender": "K",
+   "deceased": true,
+   "notes": "Prawdopodobna siostra Jadwigi Świerz. Formę nazwiska matki w metryce odczytano jako Zawadczonka.",
+   "sources": "Metryka chrztu Apolonii Świerz, Libusza, 09.01.1800, dół lewej strony. Rodzice: Tomasz Świerz i Marianna, nazwisko odczytane jako Zawadczonka.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=3505&kt=1&plik=033.jpg&x=0&y=900&zoom=3.64",
+   "events": [
+    {
+     "date": "1800-01-09",
+     "title": "chrzest",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "pol",
+   "motherId": "pom"
+  },
+  {
+   "id": "phal019",
+   "firstName": "Ludwik",
+   "lastName": "Haluch",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Ludwika Halucha i Teofili Mazurek, Libusza, 02.10.1843, poz. 9, dom nr 102. Rodzice Ludwika: Bartłomiej Haluch i Jadwiga Świerz.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1843&kt=2&plik=002.jpg&x=0&y=199&zoom=4.68\n\nAkt zgonu Teofili w 1889 r., wdowy po Ludwiku Haluchu, dom nr 102, poz. 3.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=5505&kt=1&plik=047.jpg",
+   "events": [
+    {
+     "date": "1843-10-02",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "poj",
+   "motherId": "pok"
+  },
+  {
+   "id": "phal021",
+   "firstName": "Adam",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1845-12-22",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1845-12-22, poz. 56, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=&search_lastname2=Mazurek&from_date=1843&to_date=1871",
+   "events": [],
+   "fatherId": "phal019",
+   "motherId": "plc"
+  },
+  {
+   "id": "phal022",
+   "firstName": "Marianna",
+   "lastName": "Haluch",
+   "gender": "K",
+   "birthDate": "1847-01-31",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1847-01-31, poz. 11, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=&search_lastname2=Mazurek&from_date=1843&to_date=1871",
+   "events": [],
+   "fatherId": "phal019",
+   "motherId": "plc"
+  },
+  {
+   "id": "phal023",
+   "firstName": "Jan",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1849-05-10",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1849-05-10, poz. 21, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=&search_lastname2=Mazurek&from_date=1843&to_date=1871",
+   "events": [],
+   "fatherId": "phal019",
+   "motherId": "plc"
+  },
+  {
+   "id": "phal024",
+   "firstName": "Wojciech",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1860-03-20",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1860-03-20, poz. 11, dom nr 102.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=&search_lastname2=Mazurek&from_date=1843&to_date=1871",
+   "events": [],
+   "fatherId": "phal019",
+   "motherId": "plc"
+  },
+  {
+   "id": "phal025",
+   "firstName": "Jan",
+   "lastName": "Haluch",
+   "gender": "M",
+   "deceased": true,
+   "notes": "Brat Józefa Halucha, syn Bartłomieja. W akcie ślubu miał 26 lat. W metrykach dzieci pojawiają się domy nr 79 i 193.",
+   "sources": "Akt ślubu Jana Halucha i Barbary Przybyłowicz, Libusza, 19.11.1855, poz. 2. Rodzice Jana: Bartłomiej Haluch i Jadwiga Świerz. Rodzice Barbary: Jan Przybyłowicz i Franciszka Stygar.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1855&kt=2&plik=003.jpg&x=0&y=897&zoom=3.87",
+   "events": [
+    {
+     "date": "1855-11-19",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "poj",
+   "motherId": "pok"
+  },
+  {
+   "id": "phal026",
+   "firstName": "Jan",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Jana Halucha i Barbary Przybyłowicz, Libusza, 19.11.1855, poz. 2. Rodzice Jana: Bartłomiej Haluch i Jadwiga Świerz. Rodzice Barbary: Jan Przybyłowicz i Franciszka Stygar.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1855&kt=2&plik=003.jpg&x=0&y=897&zoom=3.87",
+   "events": []
+  },
+  {
+   "id": "phal027",
+   "firstName": "Franciszka",
+   "lastName": "Przybyłowicz",
+   "maidenName": "Stygar",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Akt ślubu Jana Halucha i Barbary Przybyłowicz, Libusza, 19.11.1855, poz. 2. Rodzice Jana: Bartłomiej Haluch i Jadwiga Świerz. Rodzice Barbary: Jan Przybyłowicz i Franciszka Stygar.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1855&kt=2&plik=003.jpg&x=0&y=897&zoom=3.87",
+   "events": []
+  },
+  {
+   "id": "phal028",
+   "firstName": "Barbara",
+   "lastName": "Haluch",
+   "maidenName": "Przybyłowicz",
+   "gender": "K",
+   "deceased": true,
+   "notes": "W aktach dzieci nazwisko panieńskie zapisywano także jako Przybyło.",
+   "sources": "Akt ślubu Jana Halucha i Barbary Przybyłowicz, Libusza, 19.11.1855, poz. 2. Rodzice Jana: Bartłomiej Haluch i Jadwiga Świerz. Rodzice Barbary: Jan Przybyłowicz i Franciszka Stygar.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1855&kt=2&plik=003.jpg&x=0&y=897&zoom=3.87",
+   "events": [
+    {
+     "date": "1855-11-19",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "phal026",
+   "motherId": "phal027"
+  },
+  {
+   "id": "phal030",
+   "firstName": "Agata",
+   "lastName": "Haluch",
+   "gender": "K",
+   "birthDate": "1858-02-04",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "deathDate": "1858-02-20",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia, Libusza, 1858-02-04, poz. 3, dom nr 79.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880\n\nIndeks zgonu, Libusza, 1858-02-20, poz. 4, dom nr 79.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=06mp&rid=D&search_lastname=Haluch&search_name=Jan&search_lastname2=&from_date=1855&to_date=1905",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal031",
+   "firstName": "Ewa",
+   "lastName": "Haluch",
+   "gender": "K",
+   "birthDate": "1858-12-24",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1858-12-24, poz. 36, dom nr 79.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal032",
+   "firstName": "Katarzyna",
+   "lastName": "Haluch",
+   "gender": "K",
+   "birthDate": "1861-03-22",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "deathDate": "1861-04-02",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia, Libusza, 1861-03-22, poz. 13.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880\n\nIndeks zgonu, Libusza, 1861-04-02, poz. 10, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=06mp&rid=D&search_lastname=Haluch&search_name=Jan&search_lastname2=&from_date=1855&to_date=1905",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal033",
+   "firstName": "Maciej",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1862-02-19",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1862-02-19, poz. 5, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal034",
+   "firstName": "Józef",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1864-03-04",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "deathDate": "1868-09-27",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia, Libusza, 1864-03-04, poz. 16, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880\n\nIndeks zgonu, Libusza, 1868-09-27, poz. 31, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=06mp&rid=D&search_lastname=Haluch&search_name=Jan&search_lastname2=&from_date=1855&to_date=1905",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal035",
+   "firstName": "Maria",
+   "lastName": "Haluch",
+   "gender": "K",
+   "birthDate": "1866-10-21",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "deathDate": "1868-09-21",
+   "deathPlace": "Libusza",
+   "sources": "Indeks urodzenia, Libusza, 1866-10-21, poz. 42, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880\n\nIndeks zgonu, Libusza, 1868-09-21, poz. 30, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=06mp&rid=D&search_lastname=Haluch&search_name=Jan&search_lastname2=&from_date=1855&to_date=1905",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal036",
+   "firstName": "Józef",
+   "lastName": "Haluch",
+   "gender": "M",
+   "birthDate": "1869-07-25",
+   "birthPlace": "Libusza",
+   "deceased": true,
+   "sources": "Indeks urodzenia, Libusza, 1869-07-25, poz. 48, dom nr 193.\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=12967&search_lastname=Haluch&search_name=Barbara&search_lastname2=&from_date=1855&to_date=1880",
+   "events": [],
+   "fatherId": "phal025",
+   "motherId": "phal028"
+  },
+  {
+   "id": "phal037",
+   "firstName": "Marianna",
+   "lastName": "Pieniążek",
+   "maidenName": "Przybyłowicz",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Akt ślubu Pawła Halucha i Marianny Przybyłowicz, Libusza, 21.11.1837, prawa strona, wpis nr 2. Rodzice Marianny: Józef Przybyłowicz i Anna, której nazwisko odczytano wstępnie jako Kosińska.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=002.jpg&x=459&y=652&zoom=3.64\n\nAkt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
+   "events": [
+    {
+     "date": "1837-11-21",
+     "title": "ślub",
+     "place": "Libusza"
+    },
+    {
+     "date": "1843-11-22",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "phal038",
+   "motherId": "phal039"
+  },
+  {
+   "id": "phal038",
+   "firstName": "Józef",
+   "lastName": "Przybyłowicz",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Pawła Halucha i Marianny Przybyłowicz, Libusza, 21.11.1837, prawa strona, wpis nr 2. Rodzice Marianny: Józef Przybyłowicz i Anna, której nazwisko odczytano wstępnie jako Kosińska.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=002.jpg&x=459&y=652&zoom=3.64",
+   "events": []
+  },
+  {
+   "id": "phal039",
+   "firstName": "Anna",
+   "lastName": "Przybyłowicz",
+   "gender": "K",
+   "deceased": true,
+   "notes": "Nazwisko panieńskie odczytane wstępnie jako Kosińska. W indeksie występuje też odczyt Kasinska.",
+   "sources": "Akt ślubu Pawła Halucha i Marianny Przybyłowicz, Libusza, 21.11.1837, prawa strona, wpis nr 2. Rodzice Marianny: Józef Przybyłowicz i Anna, której nazwisko odczytano wstępnie jako Kosińska.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=002.jpg&x=459&y=652&zoom=3.64",
+   "events": []
+  },
+  {
+   "id": "phal041",
+   "firstName": "Bartłomiej",
+   "lastName": "Pieniążek",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
+   "events": [
+    {
+     "date": "1843-11-22",
+     "title": "ślub",
+     "place": "Libusza"
+    }
+   ],
+   "fatherId": "phal042",
+   "motherId": "phal043"
+  },
+  {
+   "id": "phal042",
+   "firstName": "Wojciech",
+   "lastName": "Pieniążek",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Akt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
+   "events": []
+  },
+  {
+   "id": "phal043",
+   "firstName": "Tekla",
+   "lastName": "Pieniążek",
+   "maidenName": "Kosiba",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Akt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
+   "events": []
   }
  ],
  "unions": [
@@ -10876,7 +11449,10 @@
    "id": "urx",
    "a": "p9e",
    "b": "p9f",
-   "status": "malzenstwo"
+   "date": "1873-11",
+   "place": "parafia Cieklin",
+   "status": "malzenstwo",
+   "notes": "Zapowiedzi z 1873 r., poz. 42. Dopisek o zawarciu małżeństwa odczytano wstępnie jako 18 listopada, z odesłaniem prawdopodobnie do księgi VI, karty 83. Pełny akt nieodnaleziony. Skan zapowiedzi w źródłach obojga małżonków."
   },
   {
    "id": "ury",
@@ -11074,7 +11650,10 @@
    "id": "usu",
    "a": "pca",
    "b": "pcb",
-   "status": "malzenstwo"
+   "date": "1873-11",
+   "place": "Libusza",
+   "status": "malzenstwo",
+   "notes": "Akt nr 8. Dzień ślubu odczytany wstępnie jako 18 listopada."
   },
   {
    "id": "usv",
@@ -11409,7 +11988,8 @@
    "id": "uud",
    "a": "ph1",
    "b": "p9f",
-   "status": "malzenstwo"
+   "status": "malzenstwo",
+   "notes": "Ślub przed jesienią 1873 r. W zapowiedziach ślubu z Marcinem Setlakiem Marianna występuje jako wdowa po Pawle. Data i miejsce pierwszego ślubu nieustalone."
   },
   {
    "id": "uue",
@@ -12009,7 +12589,8 @@
    "id": "uwx",
    "a": "pol",
    "b": "pom",
-   "status": "malzenstwo"
+   "status": "malzenstwo",
+   "notes": "Prawdopodobny ślub w Libuszy 16.10.1786. Tożsamość pary wymaga potwierdzenia. Skan zapisano w źródłach obojga."
   },
   {
    "id": "uwy",
@@ -12029,6 +12610,46 @@
    "id": "ux0",
    "a": "pob",
    "b": "poc",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "uhal013",
+   "a": "phal010",
+   "b": "pok",
+   "date": "1832-10-10",
+   "place": "Libusza",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "uhal020",
+   "a": "phal019",
+   "b": "plc",
+   "date": "1843-10-02",
+   "place": "Libusza",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "uhal029",
+   "a": "phal025",
+   "b": "phal028",
+   "date": "1855-11-19",
+   "place": "Libusza",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "uhal040",
+   "a": "pon",
+   "b": "phal037",
+   "date": "1837-11-21",
+   "place": "Libusza",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "uhal044",
+   "a": "phal041",
+   "b": "phal037",
+   "date": "1843-11-22",
+   "place": "Libusza",
    "status": "malzenstwo"
   }
  ]
