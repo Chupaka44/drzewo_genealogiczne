@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-20T08:42:15.706Z",
+ "exported": "2026-12-20T08:54:32.122Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -4769,7 +4769,12 @@
    "lastName": "Szczurowski",
    "gender": "M",
    "deceased": true,
-   "events": []
+   "occupation": "cieśla",
+   "notes": "Syn Tomasza Szczurowskiego i Katarzyny Szczurko. W metryce córki Petroneli zawód zapisano jako lignarius.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
+   "events": [],
+   "fatherId": "psz002",
+   "motherId": "psz003"
   },
   {
    "id": "pc9",
@@ -4778,7 +4783,11 @@
    "maidenName": "Kołodziej",
    "gender": "K",
    "deceased": true,
-   "events": []
+   "notes": "Córka Tomasza Kołodzieja. W metryce Petroneli jej matkę zapisano jako Rozalię z domu Stabuniak (odczyt wstępny), a w przekreślonej metryce Piotra jako Anastazję.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
+   "events": [],
+   "fatherId": "psz004",
+   "motherId": "psz005"
   },
   {
    "id": "pca",
@@ -10773,6 +10782,66 @@
    "gender": "K",
    "deceased": true,
    "sources": "Akt ślubu Bartłomieja Pieniążka i Marianny, wdowy po Pawle Haluchu, Libusza, 22.11.1843, poz. 13. Rodzice Bartłomieja: Wojciech Pieniążek i Tekla Kosiba.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5717&sy=4510&kt=1&plik=015.jpg&x=0&y=900&zoom=3.64",
+   "events": []
+  },
+  {
+   "id": "psz001",
+   "firstName": "Petronela",
+   "lastName": "Szczurowska",
+   "gender": "K",
+   "birthDate": "1876-07-04",
+   "birthPlace": "Przemyśl, Zasanie",
+   "deceased": true,
+   "notes": "Urodzona w domu nr 110 na Zasaniu, ochrzczona w obrządku greckokatolickim. Starsza siostra Ludwika Szczurowskiego.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064",
+   "events": [
+    {
+     "date": "1876-07-09",
+     "title": "chrzest",
+     "place": "Przemyśl, Zasanie"
+    }
+   ],
+   "fatherId": "pc8",
+   "motherId": "pc9"
+  },
+  {
+   "id": "psz002",
+   "firstName": "Tomasz",
+   "lastName": "Szczurowski",
+   "gender": "M",
+   "deceased": true,
+   "notes": "Ojciec Józefa. Imię podane w metrykach wnuków Petroneli i Piotra.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
+   "events": []
+  },
+  {
+   "id": "psz003",
+   "firstName": "Katarzyna",
+   "lastName": "Szczurko",
+   "gender": "K",
+   "deceased": true,
+   "notes": "Matka Józefa. W akcie chrztu Petroneli zapisana jako Catharina Szczurko. Metryka Piotra potwierdza imię.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
+   "events": []
+  },
+  {
+   "id": "psz004",
+   "firstName": "Tomasz",
+   "lastName": "Kołodziej",
+   "gender": "M",
+   "deceased": true,
+   "notes": "Ojciec Anny. W metryce chrztu Petroneli nazwisko zapisane jako Kołodij.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
+   "events": []
+  },
+  {
+   "id": "psz005",
+   "firstName": "Rozalia / Anastazja",
+   "lastName": "Stabuniak (?)",
+   "gender": "K",
+   "deceased": true,
+   "notes": "Matka Anny Kołodziej. Metryka Petroneli z 1876 r. wymienia Rozalię, z nazwiskiem panieńskim odczytanym jako Stabuniak. W przekreślonym wpisie chrztu Piotra z 1864 r. zapisano Anastazję. To wpis roboczy dla matki Anny. Imię i nazwisko wymagają potwierdzenia.",
+   "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
    "events": []
   }
  ],
