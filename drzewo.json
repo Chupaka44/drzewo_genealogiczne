@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-20T08:54:32.122Z",
+ "exported": "2026-12-20T08:58:23.207Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -10836,11 +10836,12 @@
   },
   {
    "id": "psz005",
-   "firstName": "Rozalia / Anastazja",
-   "lastName": "Stabuniak (?)",
+   "firstName": "Rozalia",
+   "lastName": "Kołodziej",
+   "maidenName": "Habuniak",
    "gender": "K",
    "deceased": true,
-   "notes": "Matka Anny Kołodziej. Metryka Petroneli z 1876 r. wymienia Rozalię, z nazwiskiem panieńskim odczytanym jako Stabuniak. W przekreślonym wpisie chrztu Piotra z 1864 r. zapisano Anastazję. To wpis roboczy dla matki Anny. Imię i nazwisko wymagają potwierdzenia.",
+   "notes": "Matka Anny Kołodziej. Metryka Petroneli z 1876 r. wymienia Rozalię, z nazwiskiem panieńskim odczytanym jako Habuniak.",
    "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
    "events": []
   }
