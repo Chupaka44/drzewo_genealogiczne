@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-24T00:20:08.766Z",
+ "exported": "2026-12-24T00:24:57.463Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -10947,6 +10947,19 @@
    ],
    "fatherId": "p9c",
    "motherId": "p9d"
+  },
+  {
+   "id": "pmy0tjokszuys8r",
+   "firstName": "Katarzyna",
+   "lastName": "Świątkowska",
+   "gender": "K",
+   "birthDate": "13 10 1842",
+   "birthPlace": "Pagórek",
+   "deceased": true,
+   "sources": "akt urodzenia poz. 3 lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&se=&sy=3575&kt=1&plik=028.jpg&x=83&y=276&zoom=1.6400000000000001",
+   "events": [],
+   "motherId": "psw02",
+   "fatherId": "psw01"
   }
  ],
  "unions": [
