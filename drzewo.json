@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-24T00:17:23.676Z",
+ "exported": "2026-12-24T00:19:36.230Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -9902,7 +9902,7 @@
    "gender": "K",
    "birthDate": "1889-02-14",
    "birthPlace": "Libusza",
-   "deceased": false,
+   "deceased": true,
    "sources": "Akt urodzenia i chrztu bliźniąt, Libusza 1889, poz. 10–11, dom nr 228:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=3281&sy=1889&kt=1&plik=001.jpg&x=0&y=1797&zoom=2.83",
    "events": [
     {
