@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-20T08:58:23.207Z",
+ "exported": "2026-12-24T00:16:08.065Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -1356,8 +1356,19 @@
    "deathDate": "1961-05-03",
    "burialPlace": "Korczyna",
    "notes": "W zapowiedziach 1902 zapisana jako „Agnieszka Świątek”, córka Marcina i Anny Świątkowskiej, dom 27 w Pagórku.",
-   "sources": "Cieklin, Księga zapowiedzi (skanoteka 7000), 1902 nr 2",
-   "events": [],
+   "sources": "Cieklin, Księga zapowiedzi (skanoteka 7000), 1902 nr 2\n\nPagórek, 1876, s. 2, poz. 10 po lewej. Agnieszka, ur. i ochrzczona 22.10.1876, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg\n\nCieklin, zapowiedzi 1902, poz. 2. Ślub z Józefem Setlakiem.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=120.jpg",
+   "events": [
+    {
+     "date": "1876-10-22",
+     "title": "chrzest",
+     "place": "Pagórek"
+    },
+    {
+     "date": "1902-01-22",
+     "title": "ślub",
+     "place": "Cieklin"
+    }
+   ],
    "fatherId": "p9c",
    "motherId": "p9d"
   },
@@ -3621,8 +3632,25 @@
    "firstName": "Marcin",
    "lastName": "Świątkowski",
    "gender": "M",
+   "birthDate": "1849-10-27",
+   "birthPlace": "Pagórek",
    "deceased": true,
-   "events": []
+   "occupation": "rolnik",
+   "sources": "Pagórek, księga urodzeń, s. 53, prawa strona, drugi wpis, dom 14. Marcin, ur. 27.10.1849, chrzest 28.10.1849, syn Jakuba i Heleny. Ojciec zapisany jako Świątek. Helena, córka Stanisława Młynarza. Wiek przy ślubie podany w zaokrągleniu.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=030.jpg\n\nCieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, 1876, s. 2, poz. 10 po lewej. Agnieszka, ur. i ochrzczona 22.10.1876, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg\n\nPagórek, 1879, s. 5, poz. 4, u góry po prawej. Maria, ur. 07.05.1879, chrzest 08.05.1879, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=005.jpg\n\nPagórek, 1882, s. 8, poz. 7, na dole po lewej. Adalbertus (Wojciech), ur. 08.10.1882, chrzest 09.10.1882, dom 14, syn Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=007.jpg",
+   "events": [
+    {
+     "date": "1849-10-28",
+     "title": "chrzest",
+     "place": "Pagórek"
+    },
+    {
+     "date": "1872-10-14",
+     "title": "ślub",
+     "place": "parafia Cieklin"
+    }
+   ],
+   "fatherId": "psw01",
+   "motherId": "psw02"
   },
   {
    "id": "p9d",
@@ -3630,7 +3658,14 @@
    "lastName": "Świątkowska",
    "gender": "K",
    "deceased": true,
-   "events": [],
+   "sources": "Cieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, 1876, s. 2, poz. 10 po lewej. Agnieszka, ur. i ochrzczona 22.10.1876, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg\n\nPagórek, 1879, s. 5, poz. 4, u góry po prawej. Maria, ur. 07.05.1879, chrzest 08.05.1879, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=005.jpg\n\nPagórek, 1882, s. 8, poz. 7, na dole po lewej. Adalbertus (Wojciech), ur. 08.10.1882, chrzest 09.10.1882, dom 14, syn Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=007.jpg",
+   "events": [
+    {
+     "date": "1872-10-14",
+     "title": "ślub",
+     "place": "parafia Cieklin"
+    }
+   ],
    "fatherId": "p9o",
    "motherId": "p9p"
   },
@@ -3775,6 +3810,7 @@
    "lastName": "Świątkowski",
    "gender": "M",
    "deceased": true,
+   "sources": "Cieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, 1876, s. 2, poz. 10 po lewej. Agnieszka, ur. i ochrzczona 22.10.1876, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg\n\nPagórek, 1879, s. 5, poz. 4, u góry po prawej. Maria, ur. 07.05.1879, chrzest 08.05.1879, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=005.jpg\n\nPagórek, 1882, s. 8, poz. 7, na dole po lewej. Adalbertus (Wojciech), ur. 08.10.1882, chrzest 09.10.1882, dom 14, syn Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=007.jpg",
    "events": []
   },
   {
@@ -3784,6 +3820,7 @@
    "maidenName": "Libuszewska",
    "gender": "K",
    "deceased": true,
+   "sources": "Cieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, 1876, s. 2, poz. 10 po lewej. Agnieszka, ur. i ochrzczona 22.10.1876, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg\n\nPagórek, 1879, s. 5, poz. 4, u góry po prawej. Maria, ur. 07.05.1879, chrzest 08.05.1879, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=005.jpg\n\nPagórek, 1882, s. 8, poz. 7, na dole po lewej. Adalbertus (Wojciech), ur. 08.10.1882, chrzest 09.10.1882, dom 14, syn Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=007.jpg",
    "events": []
   },
   {
@@ -10836,14 +10873,80 @@
   },
   {
    "id": "psz005",
-   "firstName": "Rozalia",
-   "lastName": "Kołodziej",
-   "maidenName": "Habuniak",
+   "firstName": "Rozalia / Anastazja",
+   "lastName": "Stabuniak (?)",
    "gender": "K",
    "deceased": true,
-   "notes": "Matka Anny Kołodziej. Metryka Petroneli z 1876 r. wymienia Rozalię, z nazwiskiem panieńskim odczytanym jako Habuniak.",
+   "notes": "Matka Anny Kołodziej. Metryka Petroneli z 1876 r. wymienia Rozalię, z nazwiskiem panieńskim odczytanym jako Stabuniak. W przekreślonym wpisie chrztu Piotra z 1864 r. zapisano Anastazję. To wpis roboczy dla matki Anny. Imię i nazwisko wymagają potwierdzenia.",
    "sources": "Przemyśl-Zasanie (parafia greckokatolicka), akt urodzenia i chrztu Petroneli Szczurowskiej, 1876, poz. 24, dom nr 110, skan 78, sygn. 56/148/0/10.1/201:\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/c60d0367d3f32fc952312724890f1a13decf29ac4466a0f94828a90391381064\n\nPrzemyśl (parafia greckokatolicka), metryka Piotra Szczurowskiego, 1864, skan 157, sygn. 56/142/0/-/7548 (wpis przekreślony):\nhttps://www.szukajwarchiwach.gov.pl/skan/-/skan/1d24d59762c4d7c072610041098df43f3af0229aaaf62225e3f96cfa25ea857a",
    "events": []
+  },
+  {
+   "id": "psw01",
+   "firstName": "Jakub",
+   "lastName": "Świątkowski",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Cieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, księga urodzeń, s. 53, prawa strona, drugi wpis, dom 14. Marcin, ur. 27.10.1849, chrzest 28.10.1849, syn Jakuba i Heleny. Ojciec zapisany jako Świątek. Helena, córka Stanisława Młynarza. Wiek przy ślubie podany w zaokrągleniu.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=030.jpg",
+   "events": []
+  },
+  {
+   "id": "psw02",
+   "firstName": "Helena",
+   "lastName": "Świątkowska",
+   "maidenName": "Młynarz",
+   "gender": "K",
+   "deceased": true,
+   "sources": "Pagórek, s. 48, chrzest Katarzyny, 13.10.1842, dom 14. Matka Helena, córka Stanisława.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=028.jpg\n\nCieklin, zapowiedzi 1872, poz. 14, pierwszy wpis po lewej. Marcin Świątkowski, lat 23, dom 14, syn Jakuba i Heleny Młynarz. Anna Świątkowska, lat 30, dom 18, córka Andrzeja i Marianny Libuszewskiej. Oboje z Pagórka. Dopisek o ślubie 14.10.1872, księga I, karta 33.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=059.jpg\n\nPagórek, księga urodzeń, s. 53, prawa strona, drugi wpis, dom 14. Marcin, ur. 27.10.1849, chrzest 28.10.1849, syn Jakuba i Heleny. Ojciec zapisany jako Świątek. Helena, córka Stanisława Młynarza. Wiek przy ślubie podany w zaokrągleniu.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=030.jpg",
+   "events": [],
+   "fatherId": "psw05"
+  },
+  {
+   "id": "psw05",
+   "firstName": "Stanisław",
+   "lastName": "Młynarz",
+   "gender": "M",
+   "deceased": true,
+   "sources": "Pagórek, księga urodzeń, s. 53, prawa strona, drugi wpis, dom 14. Marcin, ur. 27.10.1849, chrzest 28.10.1849, syn Jakuba i Heleny. Ojciec zapisany jako Świątek. Helena, córka Stanisława Młynarza. Wiek przy ślubie podany w zaokrągleniu.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=030.jpg\n\nPagórek, s. 48, chrzest Katarzyny, 13.10.1842, dom 14. Matka Helena, córka Stanisława.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3575&kt=1&plik=028.jpg",
+   "events": []
+  },
+  {
+   "id": "psw03",
+   "firstName": "Maria",
+   "lastName": "Świątkowska",
+   "gender": "K",
+   "birthDate": "1879-05-07",
+   "birthPlace": "Pagórek",
+   "deceased": true,
+   "sources": "Pagórek, 1879, s. 5, poz. 4, u góry po prawej. Maria, ur. 07.05.1879, chrzest 08.05.1879, dom 14, córka Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=005.jpg",
+   "events": [
+    {
+     "date": "1879-05-08",
+     "title": "chrzest",
+     "place": "Pagórek"
+    }
+   ],
+   "fatherId": "p9c",
+   "motherId": "p9d"
+  },
+  {
+   "id": "psw04",
+   "firstName": "Wojciech",
+   "lastName": "Świątkowski",
+   "gender": "M",
+   "birthDate": "1882-10-08",
+   "birthPlace": "Pagórek",
+   "deceased": true,
+   "sources": "Pagórek, 1882, s. 8, poz. 7, na dole po lewej. Adalbertus (Wojciech), ur. 08.10.1882, chrzest 09.10.1882, dom 14, syn Marcina i Anny.\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=007.jpg",
+   "events": [
+    {
+     "date": "1882-10-09",
+     "title": "chrzest",
+     "place": "Pagórek"
+    }
+   ],
+   "fatherId": "p9c",
+   "motherId": "p9d"
   }
  ],
  "unions": [
@@ -11513,6 +11616,8 @@
    "id": "urw",
    "a": "p9c",
    "b": "p9d",
+   "date": "1872-10-14",
+   "place": "parafia Cieklin",
    "status": "malzenstwo"
   },
   {
@@ -12720,6 +12825,12 @@
    "b": "phal037",
    "date": "1843-11-22",
    "place": "Libusza",
+   "status": "malzenstwo"
+  },
+  {
+   "id": "usw01",
+   "a": "psw01",
+   "b": "psw02",
    "status": "malzenstwo"
   }
  ]
