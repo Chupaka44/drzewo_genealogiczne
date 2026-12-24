@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-24T00:19:48.957Z",
+ "exported": "2026-12-24T00:19:52.919Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -10224,7 +10224,7 @@
    "gender": "K",
    "birthDate": "1859-04-21",
    "birthPlace": "Libusza",
-   "deceased": false,
+   "deceased": true,
    "sources": "Indeks urodzenia, Libusza 1859, poz. 17, dom nr 25:\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=B&search_lastname=Haluch&search_name=Zofia&search_lastname2=Pietrusza&from_date=1859&to_date=1859",
    "events": [],
    "fatherId": "po8",
