@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-24T00:24:57.463Z",
+ "exported": "2026-12-24T12:04:07.393Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -3694,7 +3694,13 @@
    "deceased": true,
    "notes": "Urodzona około 1855 r. według wieku 18 lat w zapowiedziach z 1873 r. W rubryce miejsca urodzenia odczytano prawdopodobnie Pagorzynę, w rubryce zamieszkania Pagórek. Dom nr 11. Dokładna data urodzenia nieustalona.\n\nCórka Magdaleny Knapikówny, co potwierdza także akt urodzenia syna Józefa z 1877 r. Ojciec Marianny pozostaje nieustalony.\n\nPrzed ślubem z Marcinem Setlakiem była wdową po Pawle. Nazwisko pierwszego męża odczytano wstępnie jako Pyznar lub Ryznar. W lokalnych źródłach Pyznar występuje również jako Pyzner. Akt pierwszego ślubu nieodnaleziony.\n\nWykluczono Marię Knapik z Jareniówki z 1854 r., córkę Wawrzyńca i Anny, oraz Mariannę Knapik z Opacia, córkę Antoniego i Magdaleny z domu Syzdek, zmarłą 15.05.1860 r.",
    "sources": "Cieklin, księga zapowiedzi, 1873, poz. 42, ostatni wpis na lewej stronie:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=7000&kt=1&plik=062.jpg&x=156&y=1633&zoom=2.28\n\nPagórek, akt urodzenia Józefa Setlaka z 10.02.1877, lewa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5833&sy=3580&kt=1&plik=004.jpg&x=0&y=303&zoom=3.03\n\nKwerenda porównawcza, wykluczona osoba. Jareniówka, chrzest Marii Knapik, 1854, skan 044, prawa strona:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5885&sy=3550&kt=1&plik=044.jpg\n\nKwerenda porównawcza, wykluczona osoba. Opacie, urodzenie Marianny Knapik 27.03.1854, poz. 1, oraz zgon 15.05.1860, poz. 4, dom nr 20:\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5690&sy=3565&kt=1&plik=019.jpg\nhttps://skanoteka.genealodzy.pl/index.php?op=pg&id=5690&sy=5500&kt=1&plik=024.jpg",
-   "events": [],
+   "events": [
+    {
+     "date": "18 11 1873",
+     "title": "ślub",
+     "place": "Pagortzyna"
+    }
+   ],
    "motherId": "p9g"
   },
   {
