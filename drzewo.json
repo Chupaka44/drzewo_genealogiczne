@@ -1,7 +1,7 @@
 {
  "app": "kronika-rodu",
  "version": 1,
- "exported": "2026-12-24T00:19:40.534Z",
+ "exported": "2026-12-24T00:19:44.300Z",
  "meta": {
   "id": "tree",
   "name": "Setlakowie"
@@ -10198,7 +10198,7 @@
    "gender": "K",
    "birthDate": "1853-01-19",
    "birthPlace": "Libusza",
-   "deceased": false,
+   "deceased": true,
    "sources": "Indeks urodzenia, Libusza 1853, poz. 4, dom nr 25:\nhttps://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=06mp&rid=B&search_lastname=Haluch&search_name=Agnieszka&search_lastname2=Pietrusza&from_date=1853&to_date=1853",
    "events": [],
    "fatherId": "po8",
